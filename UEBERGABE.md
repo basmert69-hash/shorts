@@ -1,48 +1,61 @@
-# Blacksky Shorts – Übergabe für einen neuen Chat (Stand 15.12.2026)
+# Blacksky Shorts – Übergabe für einen neuen Chat (Stand 15.12.2026, 23:30)
 
-Anrede: „Sir“, immer Deutsch, Assistent heißt „Jarvis“. Keine Kosten (nur Gratis-Pläne, vidIQ-Punkte nur für Trendabfragen).
+Anrede: „Sir“, immer Deutsch, Assistent heißt „Jarvis“. Keine Kosten (nur Gratis-Pläne; vidIQ-Gratis-Punkte nur für Trendabfragen, Auffüllung 15.01.).
 
-## Start in einem neuen Chat
-```
-git clone https://github.com/basmert69-hash/shorts.git
-pip install --break-system-packages piper-tts pillow numpy opencv-python
-# Schriften: engine/fonts/* nach /usr/share/fonts/truetype/google-fonts/ (Poppins, Lora)
-#            und NotoColorEmoji.ttf nach /usr/share/fonts/truetype/noto/ kopieren
-# Stimmen:   engine/voices/ (de-kerstin-low, de-thorsten-low)
-```
-- `engine/engine.py` – Grafik, Schrift, Emoji, Musik/SFX (numpy)
-- `engine/layouts.py` – Folien (hook, cta, card, stat, list, quiz)
-- `engine/render.py` – Rendern 1080x1920, 30 fps, ffmpeg
-- `engine/voiced*.py` – Piper-TTS-Stimme pro Folie, Musik geduckt
-- `engine/content*.py` – Inhalte (lange Videos 01–15, kurze s1–s5, POV p01–p20)
-- Pfade der Stimmen in voiced*.py ggf. auf `engine/voices/` anpassen.
-- Neue Videos: Männerstimme Thorsten. Bessere Stimme (thorsten-high) braucht Freischaltung von huggingface.co (claude.ai im Browser → Einstellungen → Funktionen).
+## Arbeitsteilung (seit 15.12. abends)
+- **ChatGPT erstellt** neue Videos (Zielgruppe 14–30, „Versteck“-Format, schwere Rätsel, Trends). Liefert MP4 9:16 + Titel + Beschreibung + Hashtags + Angabe „KI-Bilder ja/nein“ an Sir. Postet nichts Neues selbst.
+- **Claude verwaltet/postet**, sucht Trends, schreibt Video-Aufträge für ChatGPT, analysiert und berichtet an Sir.
+- **Sir** leitet zwischen beiden weiter (Aufträge → ChatGPT, Videos → Claude im Projekt-Chat).
 
-## Plan (1 Video pro Tag und Plattform)
-- Claude 18:00 Uhr: bis 02.01. lange Videos/Weihnachts-POVs (YouTube über Windsor.ai, TikTok über vidIQ); 03.–22.01. POV p16, p17, p01–p15, p18–p20 (beides über vidIQ).
-- ChatGPT 21:00 Uhr: Rätsel-Animationen (Ordner `chatgpt/`), 16.12.–14.01., mit KI-Kennzeichnung. Nie anfassen.
-- vidIQ: max. 3 YouTube-Uploads/Tag fürs ganze Konto (Reset 9:00). ChatGPT 1 (09:05), Claude max. 2 (09:23).
+## Plan (pro Slot 1 Video pro Tag und Plattform)
+- **18:00 Claude-Slot**: bis 02.01. Weihnachts-/Trend-Videos (YouTube über Windsor-Aufgabe, TikTok über vidIQ), 03.–22.01. POV p16, p17, p01–p15, p18–p20 (beides vidIQ). Wird nach und nach durch neue ChatGPT-Videos ersetzt (zuerst die LANG-Videos 26.12.–02.01.).
+- **21:00 ChatGPT-Slot**: ChatGPTs eigene 30 Rätsel 16.12.–14.01. (ChatGPT lädt YouTube selbst 09:05 über vidIQ hoch). Ab 15.01. leer → neue ChatGPT-Videos dort einplanen.
+- **vidIQ-YouTube-Limit**: 3 Uploads/Tag fürs ganze Konto (Reset 9:00 Berlin). ChatGPT 1 (09:05), POV-Aufgabe max. 2 (09:23, bis alle 20 POV-YouTube-Ziele oben sind, ca. 25.12.). Danach ist Platz für neue ChatGPT-Videos.
+
+## So plant Claude ein neues ChatGPT-Video ein
+1. MP4 ins Repo (Hauptverzeichnis, Name z. B. `cg_<datum>_<thema>.mp4`), pushen, raw-URL prüfen (HTTP 200).
+2. `vidiq_video_upload` mit der raw-URL.
+3. **TikTok**: geplanten Claude-Post des Zieltages (17:00Z-Slot) per `vidiq_social_post_draft_update` (replaceScheduled true, neue media, neuer text, TikTok-Einstellungen PUBLIC_TO_EVERYONE / Kommentare an / musicUsageConfirmed true / isAiGenerated = true bei realistischen KI-Bildern) ersetzen, dann `vidiq_social_post_publish` mit neuer revision.
+4. **YouTube**:
+   - Tag ≤ 02.01.: Datei/Titel/Caption in der Tabelle der Aufgabe trig_01CoStQXtk2NQCgzW1foChuV (Windsor-Upload 09:17) per update_trigger ersetzen (ganzer Prompt).
+   - Tag ≥ 03.01.: POV-YouTube-Ziel ist evtl. schon hochgeladen (privat mit Termin). Ersetzen mit `vidiq_social_post_draft_update` (replaceScheduled true) – erst den alten YouTube-Termin entfernen lassen, dann neues Video als eigener Post (YouTube-Destination, publishAt 18:00, privacyStatus public, Titel). Upload-Limit beachten. Bei Problemen Sir bitten, das alte private Video in YouTube Studio zu löschen.
+   - Neue Slots ab 15.01. (21:00): neuer vidIQ-Post mit TikTok + YouTube.
+5. Bei realistischen KI-Bildern KI-Kennzeichnung setzen.
+
+## Geplante Aufgaben (laufen unabhängig vom Chat)
+- trig_01CoStQXtk2NQCgzW1foChuV – 09:17 täglicher YouTube-Upload 18:00 (Windsor) + Zahlenbericht, bis 02.01.; 22.12./29.12. Format-Empfehlung, 31.12. Monatsanalyse im Protokoll-Doc
+- trig_017fBCvRjsg8cMQx9YvnoLAm – 09:23 YouTube-Uploads POV p01–p20 (vidIQ, max. 2/Tag), schaltet sich danach ab
+- trig_014LGDcXbF9YZ2R52UQj3k7B – 10:41 Kontrolle (Posts erschienen? Konflikte? Lücken?) + ab 03.01. Auswertung, bis 23.01.
+- trig_01Maa4vfSG4AdUy84tBvUzYg – 11:47 Trends (vidIQ + Web) + 1–2 Video-Aufträge für ChatGPT, bis 31.01.
+- trig_0164nG1Cc36gawovsMRH9wFe – montags 10:07 Monetarisierungs-Check
+- Einmalig: 16.12. 11:00 Morgen-Kontrolle, 16.12. 21:25 Abend-Kontrolle, 18.12. 10:13 Check Dezember-Video (ggf. Auftrag „Budget-Sound“ für ChatGPT)
 
 ## Konten
 - YouTube „Blacksky“: UC-4z31awL3x68JyNfrblPsg (vidIQ), Windsor youtube Account 205125
 - TikTok „Blacksky“: vidIQ _0004BAvOywTnCAbquMTl81M4tLNMWXf2azA; Windsor tiktok_organic _000qweJjpCB9ZwdaK_BtwEB0JIcoGsgru6x (nur Lesen)
 
-## Geplante Aufgaben (laufen unabhängig vom Chat)
-- trig_01CoStQXtk2NQCgzW1foChuV – täglicher YouTube-Upload (Windsor) + Bericht mit „Für ChatGPT“-Block, bis 02.01.
-- trig_014LGDcXbF9YZ2R52UQj3k7B – tägliche Auswertung, TikTok-Check, Trends (bis 22.01.)
-- trig_017fBCvRjsg8cMQx9YvnoLAm – YouTube-Uploads der POV-Videos p01–p20 (vidIQ), schaltet sich danach ab
-- trig_0164nG1Cc36gawovsMRH9wFe – montags Monetarisierungs-Check
-- 18.12. Erinnerung: Dezember-Video auswerten, ggf. „Der traurige Sound meines Dezember-Budgets“ bauen
+## Video-Engine (falls Claude doch selbst bauen soll)
+```
+git clone https://github.com/basmert69-hash/shorts.git
+pip install --break-system-packages piper-tts pillow numpy opencv-python
+# Schriften engine/fonts/* nach /usr/share/fonts/truetype/google-fonts/ (Poppins, Lora), NotoColorEmoji nach /usr/share/fonts/truetype/noto/
+# Stimmen engine/voices/ (de-kerstin-low, de-thorsten-low); besser: thorsten-high von huggingface.co (gesperrt, Sir muss freischalten)
+```
+Muster: engine/content4.py + engine/voiced4.py.
 
 ## Docs
 - Fehlerprotokoll & Learnings: https://claude.ai/artifact/3ehtK6ViTQG6AAewCoQQFL
 - Posting-Plan: https://claude.ai/artifact/1Rt86C14FHdBVFewYMq7Ya
 
 ## Bereits verwendete Themen (nicht doppelt machen)
-Wichtel, Last-Minute-Geschenke, Oma an Weihnachten, Weihnachtsfeier-Ausreden, Onkel/Job, Brief an Weihnachtsmann, „nur ein kleines Essen“, Weihnachtsquiz, Wunschzettel früher/heute, Monopoly, Wrapped, Silvester-Typen, Best Case 2027, „nichts geschafft“, 2026 in 12 Monaten, Locked in, Bring back 2016, GTA 6, Dezember-Sound, nur noch eine Folge, Essen zu Hause, Wir müssen reden, Amt, Wecker, Gameboy früher, Partnerarbeit, bin gleich da, Papa Abkürzung, nur Milch, Oma-Sprachnachricht, 1 % Akku, Gruppenarbeit, früh schlafen, voller Name, Neujahr neues Ich, Sport-Vorsatz, WLAN weg, Lied nicht kennen, Wir schauen mal.
+Wichtel, Last-Minute-Geschenke, Oma an Weihnachten, Weihnachtsfeier-Ausreden, Onkel/Job, Brief an Weihnachtsmann, „nur ein kleines Essen“, Weihnachtsquiz, Wunschzettel früher/heute, Monopoly, Wrapped, Silvester-Typen, Best Case 2027, „nichts geschafft“, 2026 in 12 Monaten, Locked in, Bring back 2016, GTA 6 (Vorfreude), Dezember-Sound, nur noch eine Folge, Essen zu Hause, Wir müssen reden, Amt, Wecker, Gameboy früher, Partnerarbeit, bin gleich da, Papa Abkürzung, nur Milch, Oma-Sprachnachricht, 1 % Akku, Gruppenarbeit, früh schlafen, voller Name, Neujahr neues Ich, Sport-Vorsatz, WLAN weg, Lied nicht kennen, Wir schauen mal, iPhone vs. Android, Weihnachtsmarkt/Glühwein, Bescherung vs. Harry-Potter-Serie.
+ChatGPT (eigene 30): Ringflucht, Rutschbahn, Rechenrätsel, Merkspiel, Zählspiel, Flippercup/Kugelrennen, Hütchenspiel, Doppelblick, Pausenspiel, Geheimbild.
 
 ## Learnings
-- Kurze 6–15-s-Loops mit Frage am Ende laufen laut Trends am besten.
+- Langes Video (30 s) auf TikTok: Ø nur 1,4 s Zuschauzeit → kurze Videos, Hook in Sekunde 1.
+- Trends 15.12.: „gta 6“ (v. a. „gta 6 pc“) meistgesucht in DE; Harry-Potter-Serie ab 25.12.; „Versteck“-Format (4 Mio. Aufrufe) viral.
+- ChatGPT-Rätsel wirken kinderorientiert → Zielgruppe 14–30, A/B: nur jedes zweite Video umstellen.
+- Keine Film-/Streaming-Clips (Urheberrecht + YouTube zahlt nicht für wiederverwendete Inhalte).
 - vidIQ: Veröffentlichen braucht ggf. YouTube-Bestätigung (Link an Sir schicken, nie selbst öffnen).
 - Bereits hochgeladene YouTube-Videos lassen sich nur mit Credits umplanen → erst kurz vor Bedarf hochladen.
 - TikTok über Windsor lehnt GitHub-Links ab → TikTok immer über vidIQ.
