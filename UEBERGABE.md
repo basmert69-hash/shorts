@@ -59,3 +59,10 @@ ChatGPT (eigene 30): Ringflucht, Rutschbahn, Rechenrätsel, Merkspiel, Zählspie
 - vidIQ: Veröffentlichen braucht ggf. YouTube-Bestätigung (Link an Sir schicken, nie selbst öffnen).
 - Bereits hochgeladene YouTube-Videos lassen sich nur mit Credits umplanen → erst kurz vor Bedarf hochladen.
 - TikTok über Windsor lehnt GitHub-Links ab → TikTok immer über vidIQ.
+
+## Update 15.12. 23:58 – ChatGPT-Versteck-Videos eingeplant
+- 16.12. 18:00: Blacksky_Schneesturm.mp4 (chatgpt/verstecke/) – TikTok post beeaa49b…, publicationId d8caab15… (KI-Label an); YouTube über Windsor-Tabelle (trig_01Co…), Kategorie 24.
+- 17.12. 18:00: Blacksky_Baumwurzeln.mp4 – TikTok post 9f8b9681…, publicationId 25cf8225… (KI-Label an); YouTube über Windsor-Tabelle.
+- Ersetzt: Wichtel-Ideen (16.12.) und Last-Minute-Geschenke (17.12.) – alte TikTok-publicationIds c41fa366… und 54f59802… sind absichtlich storniert, NICHT neu veröffentlichen.
+- vidIQ uploadIds: Schneesturm af8a4f8f-333a-4357-b4a5-f08650be73c4, Baumwurzeln e5d310de-6087-4b3a-853d-ea22e98aca84.
+- Vergleich nach 2–3 Tagen: Zuschauer bei Sekunde 40 (Auflösung), sonst Kommentare je 1.000 Aufrufe.
