@@ -63,8 +63,8 @@ Sir hat Jarvis für alles freie Hand gegeben, **außer Kosten verursachen** (16.
 - **trig_014LGDcXbF9YZ2R52UQj3k7B** – täglich 10:41: Kontrolle (Posts erschienen, Konflikte, leere Slots in 5 Tagen), ab 03.01. Auswertung, bis 23.01. Keine Credits.
 - **trig_01Maa4vfSG4AdUy84tBvUzYg** – täglich 11:47: Trends (vidIQ max. 10 Credits + WebSearch) + 1–2 Video-Aufträge für ChatGPT, bis 31.01.
 - **trig_0164nG1Cc36gawovsMRH9wFe** – montags 10:07: Monetarisierungs-Check, kennt beide Stufen (aktualisiert 16.12.).
-- **trig_01TDY86bDYVVXes5tuMmqBwC** – einmalig 18.12. 10:13: Dezember-Video prüfen; bei Erfolg Auftrag „Der traurige Sound meines Dezember-Budgets“ für ChatGPT. (Meldet sich im alten Chat-Verlauf.)
-- **trig_01Mebdn2m2qczJE9JDpeZWFm** – einmalig 16.12. 11:00 Morgen-Kontrolle (alte Sitzung).
+- **trig_01TDY86bDYVVXes5tuMmqBwC** – einmalig 18.12. 10:13: Dezember-Video prüfen; bei Erfolg Auftrag „Der traurige Sound meines Dezember-Budgets“ für ChatGPT. (An eine frühere Chat-Sitzung gebunden; meldet sich dort.)
+- **trig_01Mebdn2m2qczJE9JDpeZWFm** – einmalig 16.12. 11:00 Morgen-Kontrolle (an eine frühere Chat-Sitzung gebunden; nur lesen).
 - **trig_01QVLffeGvDo9DhnHk2sGzmu** – Abend-Kontrolle 16.12. 21:25: **abgeschaltet** (war veraltet, Sir hat zugestimmt).
 - Einmalige Erinnerungen im alten Chat: 16.12. 10:35 (YouTube-Upload Schneesturm + ChatGPT-09:05-Upload prüfen, KI-Häkchen) und 16.12. 21:35 (Schneesturm erschienen? erste Zahlen; Wichtel darf nicht gepostet sein). 07:00-Nachtbericht wurde gesendet.
 
