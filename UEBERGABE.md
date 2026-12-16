@@ -124,3 +124,4 @@ ChatGPT (30 Rätsel): Ringflucht, Rutschbahn, Rechenrätsel, Merkspiel, Zählspi
 - Stand 16.12. 09:40: p16 auf YouTube hochgeladen (geplant 03.01.), p17 folgt 17.12. 09:23.
 - Sir (16.12.): Die UEBERGABE.md hält Claude selbstständig aktuell und pusht direkt auf main, ohne zu fragen.
 - Sir (16.12.): Zu viele Nachrichten in zu vielen Chats sind unübersichtlich. Deshalb: alte Chat-Erinnerungen trig_016s2Wo7… (21:35) und trig_01TDY86… (18.12.) abgeschaltet (Duplikate); POV-Upload-Aufgabe meldet sich nur noch bei Fehlern; tägliche Kontrolle 10:41 ebenfalls nur bei Fehlern. Einzelkontrollen nur noch im Projekt-Chat.
+- Sir (16.12.): Bericht und Trends zusammengelegt. Die 09:17-Aufgabe (trig_01CoSt…) schickt keine Nachricht mehr, sondern schreibt einen Eintrag „BERICHT <TT.MM.>:“ ins Protokoll-Doc (Tagesprotokoll) und meldet sich nur bei Fehlern. Die 11:47-Aufgabe (trig_01Maa4…) liest ihn und schickt Sir EINE Nachricht am Tag: 📊 Bericht, 🔥 Trends, 📋 Für ChatGPT.
