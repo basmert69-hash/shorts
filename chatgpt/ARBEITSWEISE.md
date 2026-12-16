@@ -21,7 +21,7 @@ Ziel von Sir: beste Ergebnisse, keine Fehler, gute Zusammenarbeit.
 3. Flow-Clips in Originalgeschwindigkeit; kein eingefrorenes Bild, kein Zusatz-Zoom
 4. Keine Einstellung länger als 3 s; stärkste Szene in Sekunde 0–2
 5. Stimme in **einem** Stück erzeugt; kein Abbruch nach Sätzen; Satzenden ausklingen lassen
-6. Warme, tiefere Erzählstimme, etwas langsamer (Name der Stimme angeben)
+6. Warme, tiefere Erzählstimme, etwas langsamer – erzeugt mit **TTSMaker** (ttsmaker.com, kostenlos, kommerziell nutzbar; deutsche Männerstimme, Name angeben), NICHT mit der eigenen ChatGPT-Stimme
 7. Musik leiser unter der Stimme
 8. „Veo“-Wasserzeichen unten rechts mit dezentem „@blacksky“ überdeckt
 9. Länge 35–45 s
@@ -29,6 +29,12 @@ Ziel von Sir: beste Ergebnisse, keine Fehler, gute Zusammenarbeit.
 11. Loop-Ende: das letzte Bild führt zum Anfang
 12. Beitragstext mit „(KI-generierte Bilder)“, Frage, 5 Hashtags
 13. Dateiname wie im Auftrag
+
+## Kostenlose Werkzeuge (Sir, 16.12.: „Wir brauchen andere Apps für bessere Videos und Stimmen“)
+- **Bewegtbilder:** Google Flow (50 Credits/Tag gratis, Veo 3.1 Lite, 9:16). Notlösung: PixVerse (30 Credits/Tag, aber Wasserzeichen + 720p).
+- **Stimme:** TTSMaker (gratis, kommerzielle Nutzung laut Anbieter erlaubt, Wochenlimit Zeichen). NICHT ElevenLabs-Gratis (nur nicht-kommerziell → Risiko für Monetarisierung).
+- **Schnitt/Untertitel als Ersatz:** CapCut (iPhone) mit automatischen Wort-für-Wort-Untertiteln – nur Gratis-Funktionen, nichts mit „Pro“.
+- Keine bezahlten Tools, keine Abos.
 
 ## Rückmeldungen
 - Claude nennt Fehler konkret: Punkt, Sekunde, Messwert und was zu tun ist.
