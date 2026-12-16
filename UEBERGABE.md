@@ -8,6 +8,15 @@ Sir hat Jarvis für alles freie Hand gegeben, **außer Kosten verursachen** (16.
 
 ---
 
+## 0. KANALTHEMA (Sir, 16.12. abends – verbindlich)
+Sir: „Die Videos brauchen einen Sinn, wir können nicht 50 verschiedene Sachen posten, wir brauchen ein Thema.“ → **Blacksky = „Geheime Verstecke & verborgene Orte“.**
+- Alle NEUEN Videos (Aufträge an ChatGPT, beide Slots) nur noch zu diesem Thema: Verstecke an immer neuen Orten (Wald, Wüste, Unterwasser, Großstadt, Berg, Eis, Höhle, Schiff, Dachboden …), Jahreszeiten und Anlässe als Würze.
+- Serie mit Wiedererkennung: dieselbe TTSMaker-Stimme, fester Einstieg („Hier findet dich niemand …“), Titel mit Teilnummer „Versteck #N“ (Zählung startet mit dem ersten neuen Auftrag bei #1), Frage am Ende („Welches Versteck soll als Nächstes kommen?“).
+- Bereits Geplantes bis 02.01. läuft unverändert weiter (keine Lücken). Ab 03.01. nur noch Versteck-Videos; Claudes Alltags-/Weihnachts-Themen (§14) werden nicht fortgesetzt.
+- Profilbeschreibung (Empfehlung an Sir, er ändert sie selbst): „Geheime Verstecke, die niemand findet 🕳️ Jeden Tag ein neues. (KI-generiert)“
+
+---
+
 ## 1. Ziel (korrigiert nach Recherche 16.12.)
 - **Stufe 1 (Zwischenziel):** 500 Abos + 3 öffentliche Uploads/90 Tage + 3 Mio. Shorts-Aufrufe/90 Tage → nur Fan-Funding/Shopping (Mitgliedschaften, Super Thanks). **Keine Werbeeinnahmen.** Bleibt nach 01.02.2027 gleich.
 - **Stufe 2 (Werbegeld):** bis 31.01.2027: 1.000 Abos + 10 Mio. Shorts-Aufrufe/90 Tage (oder 4.000 Std.). **Neue Bewerber ab 01.02.2027: 1.000 Abos + 20 Mio. Shorts-Aufrufe/90 Tage (oder 8.000 Std.)** – offiziell bestätigt im YouTube-Blog („YouTube Partner Program updates 2027“). Ab 01.02.2027 Shorts-Werbegeld nur, solange 10 Mio. Shorts-Aufrufe/90 Tage.
@@ -141,3 +150,4 @@ ChatGPT (30 Rätsel): Ringflucht, Rutschbahn, Rechenrätsel, Merkspiel, Zählspi
 - 16.12. abends: Sir hat ChatGPTs v2 (Wasserfall, Leuchtturm) gewählt; Jarvis-v3 (Florian-Stimme, eigener Schnitt) fand Sir schlechter → verworfen. Eingeplant: TikTok 26.12. 13:00 neue publicationId 8ce0d671 (Upload c63f49ff), 31.12. 13:00 da6015ad (Upload 559dd5a2); YouTube-Tabelle trig_01CoSt… auf *_v2.mp4. Learning: Sir mag ChatGPTs Bildstil lieber als Standbild-Neuschnitt; eigene Videos nur nach Absprache.
 - 16.12.: Auf Sirs Anweisung ChatGPTs storniertes Hütchenspiel (Post 21e139c7) für 17.12. 20:00 auf TikTok neu eingeplant, neue publicationId 0fd7aa85 (alte 2a2be473 bleibt storniert). Ausnahme von „ChatGPT-Posts nicht anfassen“, nur weil Sir es ausdrücklich wollte.
 - Sir (16.12. abends): „Bis Dienstag die besten Videos nehmen“ (Plan bis 02.01. voll, nichts zu ändern; ChatGPTs Work-Kontingent leer bis Di 22.12.) und „andere Apps für bessere Videos und Stimmen“ → festgelegt (alles gratis): Google Flow für Clips, TTSMaker für die Stimme (kommerziell erlaubt), CapCut gratis für Schnitt/Untertitel als Ersatz; ElevenLabs-Gratis NICHT (nicht-kommerziell). Checkliste Punkt 6 in ARBEITSWEISE.md + 11:47-Aufgabe angepasst. Am Di 22.12. ChatGPT: v3 Wasserfall/Leuchtturm neu exportieren + ARBEITSWEISE (TTSMaker) übernehmen.
+- 16.12. abends: Kanalthema festgelegt (§0, Sir: „Ja mach das mit dem Versteck Thema“). 11:47-Aufgabe und ARBEITSWEISE.md angepasst: nur noch Versteck-Aufträge, Serie „Versteck #N“, fester Einstieg, gleiche Stimme. CapCut gibt es nicht als Plugin/Connector (Registry geprüft) – bleibt Sirs App.

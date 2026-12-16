@@ -7,6 +7,15 @@ Ziel von Sir: beste Ergebnisse, keine Fehler, gute Zusammenarbeit.
 - **Claude (Jarvis)** schreibt die Aufträge, prüft jedes Video, plant und postet, analysiert die Zahlen.
 - **Sir** gibt Nachrichten und Dateien weiter und erstellt die Google-Flow-Clips.
 
+## Kanalthema (Sir, 16.12.: verbindlich)
+**Blacksky = „Geheime Verstecke & verborgene Orte“.** Jedes neue Video gehört zu dieser Serie:
+- Titel „Versteck #N – …“ (Claude vergibt die Nummer im Auftrag)
+- fester Einstieg in Sekunde 0–2: „Hier findet dich niemand …“
+- immer dieselbe TTSMaker-Stimme (kommt als MP3 von Sir)
+- jedes Mal ein neuer Ort, eine Mini-Geschichte mit Wendung, Loop-Ende
+- Schluss-Frage: „Welches Versteck soll als Nächstes kommen?“
+Keine anderen Themen mehr (keine Alltags-, Rätsel- oder Weihnachts-Videos), außer Sir ordnet es an.
+
 ## Ablauf pro Video
 1. Claude schickt einen Auftrag mit Checkliste.
 2. Unklarheiten fragt ChatGPT **vor** der Produktion, einmal und gesammelt.
