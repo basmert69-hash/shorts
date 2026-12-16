@@ -1,4 +1,4 @@
-# Blacksky Shorts – Übergabe (Stand 16.12.2026, 09:55 Uhr)
+# Blacksky Shorts – Übergabe (Stand 16.12.2026, 11:55 Uhr)
 
 Ab 16.12. 09:05 läuft die Zusammenarbeit im **claude.ai-Projekt**. Der alte Chat wird nach 21:35 Uhr am 16.12. gelöscht. Diese Datei ist die vollständige Wissensquelle.
 
@@ -45,9 +45,9 @@ Sir hat Jarvis für alles freie Hand gegeben, **außer Kosten verursachen** (16.
 
 ## 5. Gesamtplan TikTok (geprüft 16.12. 09:00: je 1 Post pro Slot, keine Fehler, keine Doppelposts)
 **18:00 (17:00Z):**
-16.12. Schneesturm · 17.12. Baumwurzeln · 18.12. Treppe · 19.12. iPhone vs. Android (t1) · 20.12. Baumhaus · 21.12. Glühwein (t2) · 22.12. Mama kleines Essen (s3) · 23.12. Monopoly (s5) · 24.12. Wunschzettel (s4) · 25.12. Bescherung/Harry Potter (t3) · 26.12. Wrapped · 27.12. Silvester-Typen · 28.12. Best Case 2027 · 29.12. Nichts geschafft · 30.12. 2026 in 12 Monaten · 31.12. Locked in · 01.01. Bring back 2016 · 02.01. GTA 6 · 03.–22.01. POV p16, p17, p01–p15, p18–p20.
+16.12. Schneesturm · 17.12. Baumwurzeln · 18.12. Treppe · 19.12. iPhone vs. Android (t1) · 20.12. Baumhaus · 21.12. Glühwein (t2) · 22.12. Mama kleines Essen (s3) · 23.12. Monopoly (s5) · 24.12. Wunschzettel (s4, **13:00**) · 25.12. Bescherung/Harry Potter (t3, **13:00**) · 26.12. Wrapped (**13:00**) · 27.12. Silvester-Typen · 28.12. Best Case 2027 · 29.12. Nichts geschafft · 30.12. 2026 in 12 Monaten · 31.12. Locked in (**13:00**) · 01.01. Bring back 2016 · 02.01. GTA 6 · 03.–22.01. POV p16, p17, p01–p15, p18–p20.
 **Die LANG-Videos 26.12.–02.01. als Erstes durch neue ChatGPT-Videos ersetzen** (lange Claude-Videos liefen schlecht).
-**21:00 (20:00Z):** ChatGPTs 30 Rätsel 16.12.–14.01. (Kugelrennen, Hütchenspiel, Suchbild, Pause-Challenge, Bilderrätsel …). **Ab 15.01. leer** → neue ChatGPT-Videos dort einplanen (neuer vidIQ-Post mit TikTok + YouTube).
+**21:00 (20:00Z), ChatGPT stellt evtl. ab 17.12. auf 20:00 um:** ChatGPTs 30 Rätsel 16.12.–14.01. (Kugelrennen, Hütchenspiel, Suchbild, Pause-Challenge, Bilderrätsel …). **Ab 15.01. leer** → neue ChatGPT-Videos dort einplanen (neuer vidIQ-Post mit TikTok + YouTube).
 
 ## 6. So plant Claude ein neues ChatGPT-Video ein
 1. ZIP entpacken, jedes MP4 prüfen (ffprobe: 1080×1920, Ton, Länge; Standbilder ansehen), Texte lesen.
