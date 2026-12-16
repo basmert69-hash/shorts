@@ -66,3 +66,9 @@ ChatGPT (eigene 30): Ringflucht, Rutschbahn, Rechenrätsel, Merkspiel, Zählspie
 - Ersetzt: Wichtel-Ideen (16.12.) und Last-Minute-Geschenke (17.12.) – alte TikTok-publicationIds c41fa366… und 54f59802… sind absichtlich storniert, NICHT neu veröffentlichen.
 - vidIQ uploadIds: Schneesturm af8a4f8f-333a-4357-b4a5-f08650be73c4, Baumwurzeln e5d310de-6087-4b3a-853d-ea22e98aca84.
 - Vergleich nach 2–3 Tagen: Zuschauer bei Sekunde 40 (Auflösung), sonst Kommentare je 1.000 Aufrufe.
+
+## Update 16.12. 09:05 – Verstecke 03+04 eingeplant
+- 18.12. 18:00: Blacksky_Treppe.mp4 (40 s) – TikTok post 47005ece…, publicationId f78bf4b3… (ersetzt POV Oma); YouTube über Windsor-Tabelle.
+- 20.12. 18:00: Blacksky_Baumhaus.mp4 (40 s) – TikTok post 260d43e8…, publicationId ff782ddb… (ersetzt Onkel/Beruf); YouTube über Windsor-Tabelle.
+- vidIQ uploadIds: Treppe 32cfd58a-9ce5-4464-a580-a57bfa3ca07f, Baumhaus c6ff89d6-5eca-4d3a-bb23-361262433bea.
+- Lieferformat ChatGPT ab jetzt: ein ZIP pro Lieferung (MP4s + Beitragstexte.txt).
