@@ -72,3 +72,8 @@ ChatGPT (eigene 30): Ringflucht, Rutschbahn, Rechenrätsel, Merkspiel, Zählspie
 - 20.12. 18:00: Blacksky_Baumhaus.mp4 (40 s) – TikTok post 260d43e8…, publicationId ff782ddb… (ersetzt Onkel/Beruf); YouTube über Windsor-Tabelle.
 - vidIQ uploadIds: Treppe 32cfd58a-9ce5-4464-a580-a57bfa3ca07f, Baumhaus c6ff89d6-5eca-4d3a-bb23-361262433bea.
 - Lieferformat ChatGPT ab jetzt: ein ZIP pro Lieferung (MP4s + Beitragstexte.txt).
+
+## Google-Flow-Prompts (Hybrid-Versteck „U-Bahn-Station“, je 9:16, Veo 3.1 Lite, 8 s)
+Clip 1 (Hook): Vertical 9:16, cinematic, photorealistic. First-person POV with a flashlight walking down dusty stairs into an abandoned underground subway station at night. Old tiled walls, flickering emergency light, dust particles in the flashlight beam, an old train standing still in the dark. Slow forward camera movement, tense atmosphere, distant dripping water and echoing footsteps. No people, no text, no logos.
+Clip 2 (Auflösung): Vertical 9:16, cinematic, photorealistic. Inside an old subway train car turned into a cozy secret hideout: warm string lights, blankets and pillows on the seats, a small lantern, books, a steaming mug. Slow camera push-in from the door into the warm light, calm and safe atmosphere, soft crackle and quiet hum. No people, no text, no logos.
+Ab 16.12. 09:05 läuft die Zusammenarbeit im claude.ai-Projekt.
