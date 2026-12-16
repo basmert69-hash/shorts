@@ -1,4 +1,4 @@
-# Blacksky Shorts – Übergabe (Stand 16.12.2026, 09:10 Uhr)
+# Blacksky Shorts – Übergabe (Stand 16.12.2026, 09:55 Uhr)
 
 Ab 16.12. 09:05 läuft die Zusammenarbeit im **claude.ai-Projekt**. Der alte Chat wird nach 21:35 Uhr am 16.12. gelöscht. Diese Datei ist die vollständige Wissensquelle.
 
@@ -61,10 +61,11 @@ Sir hat Jarvis für alles freie Hand gegeben, **außer Kosten verursachen** (16.
 - **trig_01CoStQXtk2NQCgzW1foChuV** – täglich 09:17: YouTube-Upload des 18-Uhr-Videos (Windsor, Tabelle 16.12.–02.01.), Zahlenbericht, Protokoll-Doc. 18./19.12. erster Vergleich (Schneesturm, Baumwurzeln, Treppe; Bindung Sek. 2/30/35, Ø-%, Shares, Kommentare und Abos je 1.000, TikTok vs. YouTube). **22.12.** Format-Empfehlung inkl. Baumhaus, 29.12. Empfehlung, 31.12. Monatsanalyse. Endet 02.01.
 - **trig_017fBCvRjsg8cMQx9YvnoLAm** – täglich 09:23: YouTube-Uploads POV p01–p20 (vidIQ, max. 2/Tag), schaltet sich danach ab.
 - **trig_014LGDcXbF9YZ2R52UQj3k7B** – täglich 10:41: Kontrolle (Posts erschienen, Konflikte, leere Slots in 5 Tagen), ab 03.01. Auswertung, bis 23.01. Keine Credits.
-- **trig_01Maa4vfSG4AdUy84tBvUzYg** – täglich 11:47: Trends (vidIQ max. 10 Credits + WebSearch) + 1–2 Video-Aufträge für ChatGPT, bis 31.01.
+- **trig_01Maa4vfSG4AdUy84tBvUzYg** – täglich 11:47: Trends (vidIQ max. 10 Credits + WebSearch) + 2 Video-Aufträge für ChatGPT, bis 31.01. Seit 16.12.: mindestens 1 Versteck-Auftrag pro Tag, bis die 18-Uhr-Plätze 26.12.–02.01. ersetzt sind, danach 21-Uhr-Platz ab 15.01.; jedes Versteck-Szenario deutlich anders (Ort, Jahreszeit, Stimmung, Wendung); Aufträge mit Szenen + Sekunden, Wendung, Loop-Ende, Ziel-Datum.
 - **trig_0164nG1Cc36gawovsMRH9wFe** – montags 10:07: Monetarisierungs-Check, kennt beide Stufen (aktualisiert 16.12.).
-- **trig_01TDY86bDYVVXes5tuMmqBwC** – einmalig 18.12. 10:13: Dezember-Video prüfen; bei Erfolg Auftrag „Der traurige Sound meines Dezember-Budgets“ für ChatGPT. (An eine frühere Chat-Sitzung gebunden; meldet sich dort.)
-- **trig_01Mebdn2m2qczJE9JDpeZWFm** – einmalig 16.12. 11:00 Morgen-Kontrolle (an eine frühere Chat-Sitzung gebunden; nur lesen).
+- **trig_01TDY86bDYVVXes5tuMmqBwC** – einmalig 18.12. 10:13: Dezember-Video prüfen (an den alten Chat gebunden). **Ersatz im Projekt-Chat: trig_01AJgKhqjrzmBSfc49ij5kst** (18.12. 10:13, gleicher Inhalt).
+- **trig_01Mebdn2m2qczJE9JDpeZWFm** – Morgen-Kontrolle 16.12. 11:00: **abgeschaltet** (war veraltet, suchte noch das Wichtel-Video).
+- Projekt-Chat, einmalig 16.12.: **trig_01BZ6LNbPU3UTPUUjat3uTrw** 10:40 Morgen-Check (Schneesturm-Upload, Stornos, ChatGPT-09:05) und **trig_01CUQpP6Gzve6QAg75bRuQnt** 21:40 Abend-Check (Schneesturm + Kugelrennen erschienen?).
 - **trig_01QVLffeGvDo9DhnHk2sGzmu** – Abend-Kontrolle 16.12. 21:25: **abgeschaltet** (war veraltet, Sir hat zugestimmt).
 - Einmalige Erinnerungen im alten Chat: 16.12. 10:35 (YouTube-Upload Schneesturm + ChatGPT-09:05-Upload prüfen, KI-Häkchen) und 16.12. 21:35 (Schneesturm erschienen? erste Zahlen; Wichtel darf nicht gepostet sein). 07:00-Nachtbericht wurde gesendet.
 
@@ -117,3 +118,8 @@ ChatGPT (30 Rätsel): Ringflucht, Rutschbahn, Rechenrätsel, Merkspiel, Zählspi
 - vidIQ: Veröffentlichen braucht ggf. YouTube-Bestätigung (Link an Sir, nie selbst öffnen). Bereits hochgeladene YouTube-Videos lassen sich nur mit Credits umplanen → erst kurz vor Bedarf hochladen.
 - Geplante Aufgaben, die an eine Chat-Sitzung gebunden sind (Einmal-Erinnerungen), lassen sich nur aus dieser Sitzung ändern; konto-weite Aufgaben überall.
 - Abschalten einer Aufgabe kann automatisch blockiert werden → Sir ausdrücklich fragen.
+- vidIQ verlangt ab und zu eine neue YouTube-Freigabe (16.12. morgens). Sir öffnet den Link selbst (vidiq.com → accounts.google.com) und bestätigt alle Berechtigungen.
+- **vidIQ zeigt bei hochgeladenen YouTube-Zielen „scheduledFor: null“, obwohl der Termin auf YouTube stimmt** (16.12. per Studio-Screenshot bestätigt: Schneesturm 18:00, Capybara 21:00, p16 03.01. 18:00). Termine nur im YouTube Studio prüfen – kein Grund, Aufgaben abzuschalten.
+- vidIQ veröffentlicht geplante TikTok-Posts bis ca. 20 Min. verspätet (15.12.: 18:00 geplant, 18:09 raus). Kein Fehler, nicht neu posten.
+- Stand 16.12. 09:40: p16 auf YouTube hochgeladen (geplant 03.01.), p17 folgt 17.12. 09:23.
+- Sir (16.12.): Die UEBERGABE.md hält Claude selbstständig aktuell und pusht direkt auf main, ohne zu fragen.
