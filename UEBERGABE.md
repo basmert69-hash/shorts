@@ -13,7 +13,7 @@ Sir: „Die Videos brauchen einen Sinn, wir können nicht 50 verschiedene Sachen
 - Alle NEUEN Videos (Aufträge an ChatGPT, beide Slots) nur noch zu diesem Thema: Verstecke an immer neuen Orten (Wald, Wüste, Unterwasser, Großstadt, Berg, Eis, Höhle, Schiff, Dachboden …), Jahreszeiten und Anlässe als Würze.
 - Serie mit Wiedererkennung: dieselbe TTSMaker-Stimme, fester Einstieg („Hier findet dich niemand …“), Titel mit Teilnummer „Versteck #N“ (Zählung startet mit dem ersten neuen Auftrag bei #1), Frage am Ende („Welches Versteck soll als Nächstes kommen?“).
 - Bereits Geplantes bis 02.01. läuft unverändert weiter (keine Lücken). Ab 03.01. nur noch Versteck-Videos; Claudes Alltags-/Weihnachts-Themen (§14) werden nicht fortgesetzt.
-- Profilbeschreibung (Empfehlung an Sir, er ändert sie selbst): „Geheime Verstecke, die niemand findet 🕳️ Jeden Tag ein neues. (KI-generiert)“
+- Profilbeschreibung (von Sir am 16.12. auf YouTube + TikTok gesetzt): „Geheime Verstecke, die niemand findet 🕳️ Jeden Tag ein neues. (KI-generiert)“
 
 ---
 
